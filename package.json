@@ -6,13 +6,10 @@
   "description": "Lite version of json-schema-to-typescript",
   "author": "Boris Cherny <boris@performancejs.com> (http://performancejs.com/)",
   "license": "MIT",
-  "homepage": "https://github.com/bcherny/json-schema-to-typescript#readme",
+  "homepage": "https://github.com/antfu/json-schema-to-typescript-lite#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bcherny/json-schema-to-typescript.git"
-  },
-  "bugs": {
-    "url": "https://github.com/bcherny/json-schema-to-typescript/issues"
+    "url": "git+https://github.com/antfu/json-schema-to-typescript-lite.git"
   },
   "keywords": [
     "json",
